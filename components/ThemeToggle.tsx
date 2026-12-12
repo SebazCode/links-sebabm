@@ -25,12 +25,12 @@ export default function ThemeToggle() {
     return (
         <button
             onClick={toggleTheme}
-            className={`${styles.toggle} glass`}
+            className={styles.toggle}
             aria-label={`Cambiar tema (actual: ${theme})`}
         >
-            {theme === "light" && <Sun size={20} className={styles.icon} />}
-            {theme === "dark" && <Moon size={20} className={styles.icon} />}
-            {theme === "system" && <Laptop size={20} className={styles.icon} />}
+            {theme === "light" && <Sun size={18} className={styles.icon} />}
+            {theme === "dark" && <Moon size={18} className={styles.icon} />}
+            {theme === "system" && <Laptop size={18} className={styles.icon} />}
         </button>
     );
 }

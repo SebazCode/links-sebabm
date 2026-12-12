@@ -23,11 +23,11 @@
     font-size: 8rem;
     font-weight: 800;
     line-height: 1;
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    background: linear-gradient(135deg, var(--primary), var(--accent));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     margin: 0;
-    filter: drop-shadow(0 4px 12px rgba(8, 178, 48, 0.2));
+    filter: drop-shadow(0 4px 12px var(--primary-glow));
 }
 
 .title {
@@ -39,7 +39,7 @@
 
 .description {
     font-size: 1.1rem;
-    color: var(--muted-foreground);
+    color: var(--text-secondary);
     max-width: 300px;
     margin-bottom: 1rem;
 }
@@ -48,7 +48,7 @@
     padding: 1rem 2rem;
     border-radius: 1rem;
     font-weight: 600;
-    color: var(--primary-foreground);
+    color: #fff;
     background: var(--primary);
     transition: all 0.3s ease;
     border: 1px solid transparent;
@@ -57,7 +57,7 @@
 .button:hover {
     transform: translateY(-2px);
     box-shadow: 0 10px 20px -10px var(--primary);
-    background: var(--secondary);
+    background: var(--accent);
 }
 
 @media (max-width: 640px) {
